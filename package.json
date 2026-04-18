@@ -1,0 +1,13 @@
+{
+  "name": "masterhubpdf",
+  "version": "2.0.0",
+  "description": "MasterhubPDF - Full Stack PDF & Image Tool Platform",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
